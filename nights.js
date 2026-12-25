@@ -31,7 +31,7 @@ window.NIGHTS = [
     words: [['sich verfangen', 'запутаться'], ['die Wäscheleine', 'бельевая верёвка'], ['ausfallen', 'отменяться'], ['die Begründung', 'обоснование']]
   },
   {
-    k: .806, titel: 'Fachkunde für Heldinnen: die Ohnmacht', von: 'Qing',
+    k: .806, titel: 'Fachkunde: die Ohnmacht', von: 'Qing',
     text: [
       'Eine Heldin, die etwas auf sich hält, fällt nicht einfach um. Sie wählt das passende Verb.'
     ],
